@@ -1,10 +1,10 @@
 {
     "schema_version": 1,
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "source": "NEWS.MC SEO Desk. Extracted from the built-in copy in the news.mc snippet \"Monaco clubs\" v003e (14 Nov 2026). Read by https://news.mc every 12 hours; see README.md.",
     "meta": {
-        "checked_date": "2026-11-23",
-        "events_checked_date": "2026-11-23",
+        "checked_date": "2026-11-30",
+        "events_checked_date": "2026-11-30",
         "contact_url": "https://news.mc/contact/",
         "contact_label": "Contact NEWS.MC",
         "faq_heading": "Frequently asked questions",
@@ -40,13 +40,13 @@
                                     "url": "https://www.bam-monaco.org/",
                                     "url_label": "www.bam-monaco.org",
                                     "next_event": {
-                                        "title": "Traditional English Afternoon Tea",
-                                        "date": "2026-11-24",
-                                        "date_text": "Tuesday 24 November 2026",
-                                        "time": "15:30",
-                                        "venue": "St Paul's Anglican Church",
-                                        "note": "sold out",
-                                        "url": "https://www.bam-monaco.org/event-6893218"
+                                        "title": "BAM Drinks at Marché de Noël",
+                                        "date": "2026-12-04",
+                                        "date_text": "Friday 4 December 2026",
+                                        "time": "18:00",
+                                        "venue": "Marché de Noël, Monaco (meet at the big Christmas tree)",
+                                        "note": "drop-in, pay as you go",
+                                        "url": "https://www.bam-monaco.org/event-6904212"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.bam-monaco.org/join-us",
@@ -59,15 +59,7 @@
                                     "description": "The main Irish entry on this list. The library has a membership and runs a regular programme of lectures and symposia, a book club and a St Patrick’s Day event. For Irish residents it is effectively the community club.",
                                     "url": "https://pgil.mc/",
                                     "url_label": "pgil.mc",
-                                    "next_event": {
-                                        "title": "PGIL Book Club session",
-                                        "date": "2026-11-24",
-                                        "date_text": "Tuesday 24 November 2026",
-                                        "time": "14:00",
-                                        "venue": "",
-                                        "note": "",
-                                        "url": "https://pgil.mc/lectures/book-club-session"
-                                    },
+                                    "next_event": null,
                                     "fee": null,
                                     "membership_url": "https://pgil.mc/medias/2026-membership-application-pgil.pdf",
                                     "notes": "",
@@ -116,7 +108,15 @@
                                     "description": "Monaco association for the American community and friends of the United States, with social and cultural events.",
                                     "url": "https://monacousa.org/",
                                     "url_label": "monacousa.org",
-                                    "next_event": null,
+                                    "next_event": {
+                                        "title": "Kick Off 2027",
+                                        "date": "2027-01-12",
+                                        "date_text": "Tuesday 12 January 2027",
+                                        "time": "18:00–20:00",
+                                        "venue": "",
+                                        "note": "free entrance, venue to be announced",
+                                        "url": "https://monacousa.org/event-6931053"
+                                    },
                                     "fee": null,
                                     "membership_url": "",
                                     "notes": "",
@@ -146,13 +146,13 @@
                                     "url": "https://americancluboftheriviera.wildapricot.org/",
                                     "url_label": "americancluboftheriviera.wildapricot.org",
                                     "next_event": {
-                                        "title": "Coffee Morning in Antibes",
-                                        "date": "2026-11-25",
-                                        "date_text": "25 November 2026",
-                                        "time": "10:00",
-                                        "venue": "Le Relais du Postillon, Antibes",
+                                        "title": "Coffee Morning in Cagnes-sur-Mer",
+                                        "date": "2026-12-01",
+                                        "date_text": "Tuesday 1 December 2026",
+                                        "time": "10:30",
+                                        "venue": "Carré Bleu Plage, Cagnes-sur-Mer",
                                         "note": "",
-                                        "url": "https://americancluboftheriviera.wildapricot.org/event-6892523"
+                                        "url": "https://americancluboftheriviera.wildapricot.org/event-6914357"
                                     },
                                     "fee": {
                                         "text": "€60 a year per person, plus a one-time €40 initiation fee",
@@ -199,13 +199,13 @@
                                     "url": "https://www.club-suisse-monaco.com/",
                                     "url_label": "www.club-suisse-monaco.com",
                                     "next_event": {
-                                        "title": "Conference by Gil Mihaely: “La culture du combat en Israël”",
-                                        "date": "2026-11-23",
-                                        "date_text": "Monday 23 November 2026",
-                                        "time": "18:15–20:00",
-                                        "venue": "Hôtel Novotel Monte Carlo",
+                                        "title": "Fête de Noël 2026",
+                                        "date": "2026-12-03",
+                                        "date_text": "Thursday 3 December 2026",
+                                        "time": "19:00",
+                                        "venue": "Castelroc, Place du Palais",
                                         "note": "",
-                                        "url": "https://www.club-suisse-monaco.com/events/conference-de-gil-mihaely-la-culture-du-combat-en-israel"
+                                        "url": "https://www.club-suisse-monaco.com/events/fete-de-noel-2026"
                                     },
                                     "fee": {
                                         "text": "Admission €200 (single) or €300 (couple), once; annual membership €150 (single) or €250 (couple), January–December",
@@ -641,13 +641,13 @@
                                     "url": "https://www.nedazur.org/",
                                     "url_label": "www.nedazur.org",
                                     "next_event": {
-                                        "title": "Cleveringabijeenkomst 2026",
-                                        "date": "2026-11-28",
-                                        "date_text": "28 November 2026",
-                                        "time": "11:00–15:00",
-                                        "venue": "Royal Mougins Golf Resort, Mougins",
-                                        "note": "",
-                                        "url": "https://www.nedazur.org/mijn-dnc/nieuws/cleveringabijeenkomst-2026"
+                                        "title": "Jeu de boules Sainte-Maxime",
+                                        "date": "2026-12-02",
+                                        "date_text": "Wednesday 2 December 2026",
+                                        "time": "09:15",
+                                        "venue": "Boulodrome Prince Bertil, Sainte-Maxime",
+                                        "note": "monthly, first Wednesday",
+                                        "url": "https://www.nedazur.org/agenda/144580-jeu-de-boules-sainte-maxime"
                                     },
                                     "fee": {
                                         "text": "€40 a year (individual) or €52 a year (family), plus a one-time €10 enrolment fee per person",
@@ -680,13 +680,13 @@
                                     "url": "https://www.club-residents-etrangers-monaco.com/",
                                     "url_label": "www.club-residents-etrangers-monaco.com",
                                     "next_event": {
-                                        "title": "Vanessa von Zitzewitz – Exposition",
-                                        "date": "2026-11-25",
-                                        "date_text": "25 November 2026",
-                                        "time": "18:30",
-                                        "venue": "CREM",
+                                        "title": "Les Ballets de Monte-Carlo “Les Imprévus”",
+                                        "date": "2026-12-02",
+                                        "date_text": "Wednesday 2 December 2026",
+                                        "time": "19:00",
+                                        "venue": "Ballets de Monte-Carlo",
                                         "note": "members only",
-                                        "url": "https://www.club-residents-etrangers-monaco.com/fr/events/vanessa-von-zitzewitz-oe-exposition.html,002448"
+                                        "url": "https://www.club-residents-etrangers-monaco.com/fr/events/les-ballets-de-monte-carlo-oeles-imprevusoe.html,002452"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.club-residents-etrangers-monaco.com/fr/les-formulaires-d-adhesion.html,37",
@@ -712,13 +712,13 @@
                                     "url": "https://www.mcc.mc/",
                                     "url_label": "www.mcc.mc",
                                     "next_event": {
-                                        "title": "Forum économique : Danemark",
-                                        "date": "2026-11-24",
-                                        "date_text": "24 November 2026",
+                                        "title": "15e édition des Trophées du Club Eco Monaco",
+                                        "date": "2026-12-02",
+                                        "date_text": "Wednesday 2 December 2026",
                                         "time": "",
-                                        "venue": "",
+                                        "venue": "Grimaldi Forum",
                                         "note": "",
-                                        "url": "https://www.mcc.mc/fr/agenda/forum-economique-danemark"
+                                        "url": "https://www.mcc.mc/fr/agenda/15e-edition-des-trophees-du-club-eco-monaco"
                                     },
                                     "fee": {
                                         "text": "€700 a year (Classic) or €1,400 a year (Premium)",
@@ -857,13 +857,13 @@
                                     "url": "https://www.rotary.mc/",
                                     "url_label": "www.rotary.mc",
                                     "next_event": {
-                                        "title": "Statutory meeting and lunch",
-                                        "date": "2026-11-24",
-                                        "date_text": "24 November 2026",
-                                        "time": "12:00–14:00",
-                                        "venue": "La Môme",
+                                        "title": "Statutory meeting and dinner (visit of Rotaract Prince Albert 1er)",
+                                        "date": "2026-12-01",
+                                        "date_text": "Tuesday 1 December 2026",
+                                        "time": "20:00–22:30",
+                                        "venue": "Méridien Beach Plaza",
                                         "note": "",
-                                        "url": "https://www.rotary.mc/evenement/reunion-statutaire-dejeuner-6/"
+                                        "url": "https://www.rotary.mc/evenement/reunion-statutaire-au-meridien-diner-31/"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.rotary.mc/devenir-membre/",
@@ -991,12 +991,12 @@
                                     "url": "https://www.ufm.mc/",
                                     "url_label": "www.ufm.mc",
                                     "next_event": {
-                                        "title": "Self-defence day (women only)",
-                                        "date": "2026-11-28",
-                                        "date_text": "Saturday 28 November 2026",
-                                        "time": "10:00–17:00",
-                                        "venue": "UFM, 26 quai Jean-Charles Rey",
-                                        "note": "two sessions 10:00–13:00 and 14:00–17:00; free, registration required",
+                                        "title": "Gâteau des Reines",
+                                        "date": "2027-01-16",
+                                        "date_text": "Saturday 16 January 2027",
+                                        "time": "",
+                                        "venue": "",
+                                        "note": "",
                                         "url": "https://www.ufm.mc/self-defense/"
                                     },
                                     "fee": {
@@ -1058,15 +1058,7 @@
                                     "description": "Professional women’s network and annual leadership forum in Monaco, not a traditional service club.",
                                     "url": "https://www.monacowomenforum.com/en",
                                     "url_label": "www.monacowomenforum.com/en",
-                                    "next_event": {
-                                        "title": "Making Waves: a Maritime Panel Discussion",
-                                        "date": "2026-11-23",
-                                        "date_text": "23 November 2026",
-                                        "time": "18:00–20:00",
-                                        "venue": "Le Méridien Beach Plaza",
-                                        "note": "",
-                                        "url": "https://www.monacowomenforum.com/en/event-details/making-waves-une-table-ronde-sur-le-maritime"
-                                    },
+                                    "next_event": null,
                                     "fee": {
                                         "text": "€150 a year",
                                         "url": "https://www.monacowomenforum.com/en/network"
