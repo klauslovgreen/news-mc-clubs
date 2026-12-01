@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "source": "NEWS.MC SEO Desk. Extracted from the built-in copy in the news.mc snippet \"Monaco clubs\" v003e (14 Nov 2026). Read by https://news.mc every 12 hours; see README.md.",
     "meta": {
         "checked_date": "2026-11-30",
@@ -36,7 +36,7 @@
                                 {
                                     "name": "British Association of Monaco (BAM)",
                                     "short_name": "British Association of Monaco",
-                                    "description": "Founded on 30 October 1935; social and charitable association for British and Commonwealth residents, with associate membership open to other nationalities. About 250 members.",
+                                    "description": "Founded on 30 October 1935; social and charitable association for British and Commonwealth residents, with associate membership open to other nationalities. About 300 members. Upcoming events: <a href=\"https://www.bam-monaco.org/events\" rel=\"noopener\" target=\"_blank\">bam-monaco.org/events</a>.",
                                     "url": "https://www.bam-monaco.org/",
                                     "url_label": "www.bam-monaco.org",
                                     "next_event": {
@@ -146,13 +146,13 @@
                                     "url": "https://americancluboftheriviera.wildapricot.org/",
                                     "url_label": "americancluboftheriviera.wildapricot.org",
                                     "next_event": {
-                                        "title": "Coffee Morning in Cagnes-sur-Mer",
-                                        "date": "2026-12-01",
-                                        "date_text": "Tuesday 1 December 2026",
-                                        "time": "10:30",
-                                        "venue": "Carré Bleu Plage, Cagnes-sur-Mer",
+                                        "title": "Coffee Morning in Monaco",
+                                        "date": "2026-12-07",
+                                        "date_text": "Monday 7 December 2026",
+                                        "time": "09:30",
+                                        "venue": "La Note Bleue, Plage du Larvotto, Avenue Princesse Grace, 98000 Monaco",
                                         "note": "",
-                                        "url": "https://americancluboftheriviera.wildapricot.org/event-6914357"
+                                        "url": "https://americancluboftheriviera.wildapricot.org/event-6914358"
                                     },
                                     "fee": {
                                         "text": "€60 a year per person, plus a one-time €40 initiation fee",
