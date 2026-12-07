@@ -1,10 +1,10 @@
 {
     "schema_version": 1,
-    "updated": "2026-12-01",
+    "updated": "2026-12-07",
     "source": "NEWS.MC SEO Desk. Extracted from the built-in copy in the news.mc snippet \"Monaco clubs\" v003e (14 Nov 2026). Read by https://news.mc every 12 hours; see README.md.",
     "meta": {
-        "checked_date": "2026-11-30",
-        "events_checked_date": "2026-11-30",
+        "checked_date": "2026-12-07",
+        "events_checked_date": "2026-12-07",
         "contact_url": "https://news.mc/contact/",
         "contact_label": "Contact NEWS.MC",
         "faq_heading": "Frequently asked questions",
@@ -40,13 +40,13 @@
                                     "url": "https://www.bam-monaco.org/",
                                     "url_label": "www.bam-monaco.org",
                                     "next_event": {
-                                        "title": "BAM Drinks at Marché de Noël",
-                                        "date": "2026-12-04",
-                                        "date_text": "Friday 4 December 2026",
-                                        "time": "18:00",
-                                        "venue": "Marché de Noël, Monaco (meet at the big Christmas tree)",
-                                        "note": "drop-in, pay as you go",
-                                        "url": "https://www.bam-monaco.org/event-6904212"
+                                        "title": "BAM Christmas Lunch at Norma",
+                                        "date": "2026-12-09",
+                                        "date_text": "Wednesday 9 December 2026",
+                                        "time": "12:30",
+                                        "venue": "Norma",
+                                        "note": "SOLD OUT",
+                                        "url": "https://www.bam-monaco.org/event-6917333"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.bam-monaco.org/join-us",
@@ -179,13 +179,13 @@
                                     "url": "https://www.cai-asso.com/",
                                     "url_label": "www.cai-asso.com",
                                     "next_event": {
-                                        "title": "Jour Fixe and Advent Tea Time",
-                                        "date": "2026-12-03",
-                                        "date_text": "Thursday 3 December 2026",
-                                        "time": "17:00–19:00",
-                                        "venue": "Restaurant Marlow, Mareterra",
+                                        "title": "Ballet “Bronia” and “Altro Canto”, followed by dinner",
+                                        "date": "2026-12-19",
+                                        "date_text": "Saturday 19 December 2026",
+                                        "time": "19:30",
+                                        "venue": "Grimaldi Forum, Salle des Princes (dinner at Cantinetta Antinori)",
                                         "note": "",
-                                        "url": "https://www.cai-asso.com/fr/agenda/jour-fixe-et-tea-time-de-l-avent-au-restaurant-marlow-000477"
+                                        "url": "https://www.cai-asso.com/fr/agenda/ballet-bronia-et-altro-canto-au-grimaldi-forum-000506"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.cai-asso.com/fr/comment-devenir-membre-du-cai-32",
@@ -199,13 +199,13 @@
                                     "url": "https://www.club-suisse-monaco.com/",
                                     "url_label": "www.club-suisse-monaco.com",
                                     "next_event": {
-                                        "title": "Fête de Noël 2026",
-                                        "date": "2026-12-03",
-                                        "date_text": "Thursday 3 December 2026",
-                                        "time": "19:00",
-                                        "venue": "Castelroc, Place du Palais",
-                                        "note": "",
-                                        "url": "https://www.club-suisse-monaco.com/events/fete-de-noel-2026"
+                                        "title": "Breakfast Briefing: Economic Outlook with CFM Indosuez Monaco",
+                                        "date": "2026-12-17",
+                                        "date_text": "Thursday 17 December 2026",
+                                        "time": "09:30–11:00",
+                                        "venue": "Club des Résidents Étrangers de Monaco",
+                                        "note": "members",
+                                        "url": "https://www.club-suisse-monaco.com/events/breakfast-briefing-economic-outlook-with-cfm-indosuez-monaco"
                                     },
                                     "fee": {
                                         "text": "Admission €200 (single) or €300 (couple), once; annual membership €150 (single) or €250 (couple), January–December",
@@ -222,13 +222,13 @@
                                     "url": "https://amitiesbelges.com/",
                                     "url_label": "amitiesbelges.com",
                                     "next_event": {
-                                        "title": "Dîner de Noël",
-                                        "date": "2026-12-04",
-                                        "date_text": "4 December 2026",
+                                        "title": "Apéritif de rentrée & Galette des Rois",
+                                        "date": "2027-01-06",
+                                        "date_text": "Wednesday 6 January 2027",
                                         "time": "",
                                         "venue": "",
-                                        "note": "members only",
-                                        "url": "https://amitiesbelges.com/product/diner-de-noel-04-12-2026/"
+                                        "note": "",
+                                        "url": "https://amitiesbelges.com/product/aperitif-de-rentree-galette-des-rois-06-01-2027/"
                                     },
                                     "fee": {
                                         "text": "€95 a year (adults under 30), €200 a year (adults over 30), €350 a year (couple)",
@@ -245,13 +245,13 @@
                                     "url": "https://www.vlaamseclub.mc/",
                                     "url_label": "www.vlaamseclub.mc",
                                     "next_event": {
-                                        "title": "Sinterklaas",
-                                        "date": "2026-12-06",
-                                        "date_text": "Sunday 6 December 2026",
-                                        "time": "15:00",
-                                        "venue": "Quai des Artistes",
+                                        "title": "Nieuwjaarsdiner",
+                                        "date": "2027-01-15",
+                                        "date_text": "Friday 15 January 2027",
+                                        "time": "20:00",
+                                        "venue": "Automobile Club de Monaco",
                                         "note": "",
-                                        "url": "https://www.vlaamseclub.mc/events/31"
+                                        "url": "https://www.vlaamseclub.mc/events/40"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.vlaamseclub.mc/join",
@@ -329,7 +329,15 @@
                                     "description": "Founded in 1979 and affiliated with the Dante Alighieri Society in Rome. Promotes Italian language and culture, with courses, PLIDA certification and cultural events.",
                                     "url": "https://www.ladantemonaco.com/",
                                     "url_label": "www.ladantemonaco.com",
-                                    "next_event": null,
+                                    "next_event": {
+                                        "title": "Conferenza: “Da simbolo nazionale a icona pop. Usi e abusi di Dante nei secoli XX e XXI”",
+                                        "date": "2026-12-10",
+                                        "date_text": "Thursday 10 December 2026",
+                                        "time": "",
+                                        "venue": "Théâtre des Variétés",
+                                        "note": "",
+                                        "url": "https://www.ladantemonaco.com/eventi/stagione-26-27/"
+                                    },
                                     "fee": null,
                                     "membership_url": "https://www.ladantemonaco.com/diventa-socio/perche-diventare-socio.kl",
                                     "notes": "",
@@ -341,15 +349,7 @@
                                     "description": "Official elected Committee of Italians Abroad for the Principality, representing the Italian community vis-à-vis the Italian authorities.",
                                     "url": "https://comites-monaco.org/",
                                     "url_label": "comites-monaco.org",
-                                    "next_event": {
-                                        "title": "Concerto di Natale",
-                                        "date": "2026-12-03",
-                                        "date_text": "Thursday 3 December 2026",
-                                        "time": "18:00",
-                                        "venue": "Espace Léo Ferré",
-                                        "note": "",
-                                        "url": "https://comites-monaco.org/2026/11/06/con-il-com-it-es-al-concerto-di-natale-2026-come-partecipare/"
-                                    },
+                                    "next_event": null,
                                     "fee": null,
                                     "membership_url": "",
                                     "notes": "",
@@ -430,13 +430,13 @@
                                     "url": "https://chm.mc/",
                                     "url_label": "chm.mc",
                                     "next_event": {
-                                        "title": "Christmas Dinner",
-                                        "date": "2026-12-03",
-                                        "date_text": "3 December 2026",
-                                        "time": "20:30",
-                                        "venue": "Sass’ Café",
-                                        "note": "",
-                                        "url": "https://chm.mc/2026/09/20/christmas-dinner/"
+                                        "title": "CHM Monthly Drinks",
+                                        "date": "2026-12-10",
+                                        "date_text": "Thursday 10 December 2026",
+                                        "time": "18:30–20:30",
+                                        "venue": "Bar des Artistes",
+                                        "note": "drinks bought individually at the venue",
+                                        "url": "https://chm.mc/2026/11/20/chm-monthly-drinks-december-2026/"
                                     },
                                     "fee": {
                                         "text": "€150 a year (2026 subscription, expires 31 January 2027)",
@@ -641,13 +641,13 @@
                                     "url": "https://www.nedazur.org/",
                                     "url_label": "www.nedazur.org",
                                     "next_event": {
-                                        "title": "Jeu de boules Sainte-Maxime",
-                                        "date": "2026-12-02",
-                                        "date_text": "Wednesday 2 December 2026",
-                                        "time": "09:15",
-                                        "venue": "Boulodrome Prince Bertil, Sainte-Maxime",
-                                        "note": "monthly, first Wednesday",
-                                        "url": "https://www.nedazur.org/agenda/144580-jeu-de-boules-sainte-maxime"
+                                        "title": "Golfwedstrijd Golf Bluegreen Sainte-Maxime",
+                                        "date": "2026-12-11",
+                                        "date_text": "Friday 11 December 2026",
+                                        "time": "09:00",
+                                        "venue": "Golf Bluegreen, Sainte-Maxime",
+                                        "note": "",
+                                        "url": "https://www.nedazur.org/agenda/golfwedstrijd-golf-bluegreen-sainte-maxime"
                                     },
                                     "fee": {
                                         "text": "€40 a year (individual) or €52 a year (family), plus a one-time €10 enrolment fee per person",
@@ -680,13 +680,13 @@
                                     "url": "https://www.club-residents-etrangers-monaco.com/",
                                     "url_label": "www.club-residents-etrangers-monaco.com",
                                     "next_event": {
-                                        "title": "Les Ballets de Monte-Carlo “Les Imprévus”",
-                                        "date": "2026-12-02",
-                                        "date_text": "Wednesday 2 December 2026",
-                                        "time": "19:00",
-                                        "venue": "Ballets de Monte-Carlo",
-                                        "note": "members only",
-                                        "url": "https://www.club-residents-etrangers-monaco.com/fr/events/les-ballets-de-monte-carlo-oeles-imprevusoe.html,002452"
+                                        "title": "Christmas wreath workshop with Stanislas Ducreux",
+                                        "date": "2026-12-14",
+                                        "date_text": "Monday 14 December 2026",
+                                        "time": "15:00",
+                                        "venue": "CREM",
+                                        "note": "members only, €40 per person, limited places",
+                                        "url": "https://www.club-residents-etrangers-monaco.com/fr/events/atelier-de-creation-de-couronnes-de-noel-avec-stanislas-ducreux.html,002454"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.club-residents-etrangers-monaco.com/fr/les-formulaires-d-adhesion.html,37",
@@ -712,13 +712,13 @@
                                     "url": "https://www.mcc.mc/",
                                     "url_label": "www.mcc.mc",
                                     "next_event": {
-                                        "title": "15e édition des Trophées du Club Eco Monaco",
-                                        "date": "2026-12-02",
-                                        "date_text": "Wednesday 2 December 2026",
+                                        "title": "Session spéciale Rendez-vous BtoB entre Adhérents",
+                                        "date": "2026-12-10",
+                                        "date_text": "Thursday 10 December 2026",
                                         "time": "",
-                                        "venue": "Grimaldi Forum",
-                                        "note": "",
-                                        "url": "https://www.mcc.mc/fr/agenda/15e-edition-des-trophees-du-club-eco-monaco"
+                                        "venue": "Monte-Carlo Bay Hotel",
+                                        "note": "members only",
+                                        "url": "https://www.mcc.mc/fr/agenda/session-speciale-rendez-vous-btob-entre-adherents-de-la-chambre-de-commerce-de-monaco"
                                     },
                                     "fee": {
                                         "text": "€700 a year (Classic) or €1,400 a year (Premium)",
@@ -857,13 +857,13 @@
                                     "url": "https://www.rotary.mc/",
                                     "url_label": "www.rotary.mc",
                                     "next_event": {
-                                        "title": "Statutory meeting and dinner (visit of Rotaract Prince Albert 1er)",
-                                        "date": "2026-12-01",
-                                        "date_text": "Tuesday 1 December 2026",
+                                        "title": "Statutory meeting and dinner (conference by Mme Benoîte de Sevelinge, Director of CHPG)",
+                                        "date": "2026-12-15",
+                                        "date_text": "Tuesday 15 December 2026",
                                         "time": "20:00–22:30",
                                         "venue": "Méridien Beach Plaza",
                                         "note": "",
-                                        "url": "https://www.rotary.mc/evenement/reunion-statutaire-au-meridien-diner-31/"
+                                        "url": "https://www.rotary.mc/evenement/reunion-statutaire-au-meridien-diner-32/"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.rotary.mc/devenir-membre/",
@@ -1092,14 +1092,14 @@
                                     "url": "https://yacht-club-monaco.mc/",
                                     "url_label": "yacht-club-monaco.mc",
                                     "next_event": {
-                                        "title": "Navicap Challenge Trophée Elena Sivoldaeva",
-                                        "date": "2026-12-04",
-                                        "end_date": "2026-12-06",
-                                        "date_text": "4–6 December 2026",
+                                        "title": "Monaco Sportsboat Winter Series",
+                                        "date": "2026-12-10",
+                                        "end_date": "2026-12-13",
+                                        "date_text": "10–13 December 2026",
                                         "time": "",
                                         "venue": "",
                                         "note": "",
-                                        "url": "https://yacht-club-monaco.mc/evenements/sportifs/navicap/"
+                                        "url": "https://yacht-club-monaco.mc/evenements/sportifs/monaco-sportsboat-winter-series/"
                                     },
                                     "fee": null,
                                     "membership_url": "https://yacht-club-monaco.mc/le-club/devenir-membre/",
