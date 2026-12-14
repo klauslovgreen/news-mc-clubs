@@ -121,11 +121,14 @@
                                         "date": "2027-01-19",
                                         "date_text": "Tuesday 19 January 2027",
                                         "time": "18:00–20:00",
-                                        "venue": "TBA",
+                                        "venue": "La Rascasse",
                                         "note": "free entrance",
                                         "url": "https://monacousa.org/event-6931053"
                                     },
-                                    "fee": null,
+                                    "fee": {
+                                        "text": "€120 a year (annual membership); €60 a year (student membership, under 25)",
+                                        "url": "https://monacousa.org/join-us"
+                                    },
                                     "membership_url": "",
                                     "notes": "",
                                     "status": "active"
