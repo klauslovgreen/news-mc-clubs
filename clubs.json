@@ -1,10 +1,10 @@
 {
     "schema_version": 1,
-    "updated": "2026-12-07",
+    "updated": "2026-12-14",
     "source": "NEWS.MC SEO Desk. Extracted from the built-in copy in the news.mc snippet \"Monaco clubs\" v003e (14 Nov 2026). Read by https://news.mc every 12 hours; see README.md.",
     "meta": {
-        "checked_date": "2026-12-07",
-        "events_checked_date": "2026-12-07",
+        "checked_date": "2026-12-14",
+        "events_checked_date": "2026-12-14",
         "contact_url": "https://news.mc/contact/",
         "contact_label": "Contact NEWS.MC",
         "faq_heading": "Frequently asked questions",
@@ -40,13 +40,13 @@
                                     "url": "https://www.bam-monaco.org/",
                                     "url_label": "www.bam-monaco.org",
                                     "next_event": {
-                                        "title": "BAM Christmas Lunch at Norma",
-                                        "date": "2026-12-09",
-                                        "date_text": "Wednesday 9 December 2026",
-                                        "time": "12:30",
-                                        "venue": "Norma",
-                                        "note": "SOLD OUT",
-                                        "url": "https://www.bam-monaco.org/event-6917333"
+                                        "title": "The Tea Cosy Club",
+                                        "date": "2026-12-18",
+                                        "date_text": "Friday 18 December 2026",
+                                        "time": "15:00",
+                                        "venue": "St Paul Anglican Church",
+                                        "note": "",
+                                        "url": "https://www.bam-monaco.org/event-6946373"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.bam-monaco.org/join-us",
@@ -59,7 +59,15 @@
                                     "description": "The main Irish entry on this list. The library has a membership and runs a regular programme of lectures and symposia, a book club and a St Patrick’s Day event. For Irish residents it is effectively the community club.",
                                     "url": "https://pgil.mc/",
                                     "url_label": "pgil.mc",
-                                    "next_event": null,
+                                    "next_event": {
+                                        "title": "PGIL Book Club session",
+                                        "date": "2026-12-15",
+                                        "date_text": "Tuesday 15 December 2026",
+                                        "time": "14:00",
+                                        "venue": "",
+                                        "note": "",
+                                        "url": "https://pgil.mc/lectures/book-club-session"
+                                    },
                                     "fee": null,
                                     "membership_url": "https://pgil.mc/medias/2026-membership-application-pgil.pdf",
                                     "notes": "",
@@ -146,13 +154,13 @@
                                     "url": "https://americancluboftheriviera.wildapricot.org/",
                                     "url_label": "americancluboftheriviera.wildapricot.org",
                                     "next_event": {
-                                        "title": "Coffee Morning in Monaco",
-                                        "date": "2026-12-07",
-                                        "date_text": "Monday 7 December 2026",
-                                        "time": "09:30",
-                                        "venue": "La Note Bleue, Plage du Larvotto, Avenue Princesse Grace, 98000 Monaco",
+                                        "title": "Coffee Morning in Nice",
+                                        "date": "2026-12-15",
+                                        "date_text": "Tuesday 15 December 2026",
+                                        "time": "10:30",
+                                        "venue": "Hôtel Aston La Scala, Nice",
                                         "note": "",
-                                        "url": "https://americancluboftheriviera.wildapricot.org/event-6914358"
+                                        "url": "https://americancluboftheriviera.wildapricot.org/event-6914359"
                                     },
                                     "fee": {
                                         "text": "€60 a year per person, plus a one-time €40 initiation fee",
@@ -329,15 +337,7 @@
                                     "description": "Founded in 1979 and affiliated with the Dante Alighieri Society in Rome. Promotes Italian language and culture, with courses, PLIDA certification and cultural events.",
                                     "url": "https://www.ladantemonaco.com/",
                                     "url_label": "www.ladantemonaco.com",
-                                    "next_event": {
-                                        "title": "Conferenza: “Da simbolo nazionale a icona pop. Usi e abusi di Dante nei secoli XX e XXI”",
-                                        "date": "2026-12-10",
-                                        "date_text": "Thursday 10 December 2026",
-                                        "time": "",
-                                        "venue": "Théâtre des Variétés",
-                                        "note": "",
-                                        "url": "https://www.ladantemonaco.com/eventi/stagione-26-27/"
-                                    },
+                                    "next_event": null,
                                     "fee": null,
                                     "membership_url": "https://www.ladantemonaco.com/diventa-socio/perche-diventare-socio.kl",
                                     "notes": "",
@@ -430,13 +430,13 @@
                                     "url": "https://chm.mc/",
                                     "url_label": "chm.mc",
                                     "next_event": {
-                                        "title": "CHM Monthly Drinks",
-                                        "date": "2026-12-10",
-                                        "date_text": "Thursday 10 December 2026",
-                                        "time": "18:30–20:30",
-                                        "venue": "Bar des Artistes",
-                                        "note": "drinks bought individually at the venue",
-                                        "url": "https://chm.mc/2026/11/20/chm-monthly-drinks-december-2026/"
+                                        "title": "Traditional Vasilopita Event 2027",
+                                        "date": "2027-01-24",
+                                        "date_text": "Sunday 24 January 2027",
+                                        "time": "19:00",
+                                        "venue": "Yacht Club de Monaco",
+                                        "note": "Active CHM members only",
+                                        "url": "https://chm.mc/2026/10/16/traditional-vasilopita-event-2027/"
                                     },
                                     "fee": {
                                         "text": "€150 a year (2026 subscription, expires 31 January 2027)",
@@ -641,13 +641,13 @@
                                     "url": "https://www.nedazur.org/",
                                     "url_label": "www.nedazur.org",
                                     "next_event": {
-                                        "title": "Golfwedstrijd Golf Bluegreen Sainte-Maxime",
-                                        "date": "2026-12-11",
-                                        "date_text": "Friday 11 December 2026",
-                                        "time": "09:00",
-                                        "venue": "Golf Bluegreen, Sainte-Maxime",
+                                        "title": "Aangeklede kerstborrel",
+                                        "date": "2026-12-19",
+                                        "date_text": "Saturday 19 December 2026",
+                                        "time": "16:00–18:00",
+                                        "venue": "Brasserie Rive Masséna, Nice",
                                         "note": "",
-                                        "url": "https://www.nedazur.org/agenda/golfwedstrijd-golf-bluegreen-sainte-maxime"
+                                        "url": "https://www.nedazur.org/agenda/aangeklede-kerstborrel"
                                     },
                                     "fee": {
                                         "text": "€40 a year (individual) or €52 a year (family), plus a one-time €10 enrolment fee per person",
@@ -711,15 +711,7 @@
                                     "description": "On 5 October 2026 the Monaco Economic Board officially became the Chamber of Commerce of Monaco, the Principality’s main business membership body for companies registered in Monaco. The old address meb.mc redirects here.",
                                     "url": "https://www.mcc.mc/",
                                     "url_label": "www.mcc.mc",
-                                    "next_event": {
-                                        "title": "Session spéciale Rendez-vous BtoB entre Adhérents",
-                                        "date": "2026-12-10",
-                                        "date_text": "Thursday 10 December 2026",
-                                        "time": "",
-                                        "venue": "Monte-Carlo Bay Hotel",
-                                        "note": "members only",
-                                        "url": "https://www.mcc.mc/fr/agenda/session-speciale-rendez-vous-btob-entre-adherents-de-la-chambre-de-commerce-de-monaco"
-                                    },
+                                    "next_event": null,
                                     "fee": {
                                         "text": "€700 a year (Classic) or €1,400 a year (Premium)",
                                         "url": "https://www.mcc.mc/fr/pourquoi-adherer"
@@ -759,13 +751,13 @@
                                     "url": "https://www.afce-monaco.org/",
                                     "url_label": "www.afce-monaco.org",
                                     "next_event": {
-                                        "title": "Soirée de Noël",
-                                        "date": "2026-12-10",
-                                        "date_text": "Thursday 10 December 2026",
-                                        "time": "19:00–23:00",
-                                        "venue": "",
-                                        "note": "",
-                                        "url": "https://www.afce-monaco.org/agenda/55w3rdeo123ysnrz4y3t6h2vq6kvnd-r7f2f-ckads-w8385-58mfj-zdtmt-g9ja7-gzwcg-zj22s"
+                                        "title": "Pôle I, Module 2: “Entreprendre sans s’oublier”",
+                                        "date": "2026-12-15",
+                                        "date_text": "Tuesday 15 December 2026",
+                                        "time": "11:30–12:30",
+                                        "venue": "Monaco",
+                                        "note": "Training cycle for AFCEM members",
+                                        "url": "https://www.afce-monaco.org/agenda/55w3rdeo123ysnrz4y3t6h2vq6kvnd-r7f2f-ckads-w8385-58mfj-zdtmt-g9ja7-gzwcg-a9lad-9z7j6"
                                     },
                                     "fee": null,
                                     "membership_url": "https://www.afce-monaco.org/devenir-membre",
@@ -1058,7 +1050,15 @@
                                     "description": "Professional women’s network and annual leadership forum in Monaco, not a traditional service club.",
                                     "url": "https://www.monacowomenforum.com/en",
                                     "url_label": "www.monacowomenforum.com/en",
-                                    "next_event": null,
+                                    "next_event": {
+                                        "title": "NetWalking",
+                                        "date": "2027-01-14",
+                                        "date_text": "Thursday 14 January 2027",
+                                        "time": "09:30–11:00",
+                                        "venue": "Jardin Japonais, Monaco",
+                                        "note": "",
+                                        "url": "https://www.monacowomenforum.com/en/event-details/netwalking-le-14-01-2"
+                                    },
                                     "fee": {
                                         "text": "€150 a year",
                                         "url": "https://www.monacowomenforum.com/en/network"
@@ -1092,10 +1092,10 @@
                                     "url": "https://yacht-club-monaco.mc/",
                                     "url_label": "yacht-club-monaco.mc",
                                     "next_event": {
-                                        "title": "Monaco Sportsboat Winter Series",
-                                        "date": "2026-12-10",
-                                        "end_date": "2026-12-13",
-                                        "date_text": "10–13 December 2026",
+                                        "title": "Monaco Sportsboat Winter Series, Act 3",
+                                        "date": "2027-02-11",
+                                        "end_date": "2027-02-14",
+                                        "date_text": "11–14 February 2027",
                                         "time": "",
                                         "venue": "",
                                         "note": "",
